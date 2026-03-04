@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusStream // Protocol 2.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body class="grid-bg">
+
+    <!-- Theme Toggle Button -->
+    <div class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Mode">
+        <span class="theme-toggle-icon" id="themeIcon">
+            <i data-lucide="sun" class="w-5 h-5"></i>
+        </span>
+        <span class="theme-toggle-label" id="themeLabel">Dark</span>
+    </div>
+
+    <nav class="fixed top-0 w-full z-[100] p-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center cyber-card rounded-full px-8 py-3 border border-white/10">
+            <div class="flex items-center gap-3">
+                <i data-lucide="shield-half" class="text-cyan-400 w-6 h-6"></i>
+                <span class="text-xl font-bold tracking-[0.3em] uppercase">Nexus<span class="text-cyan-400">Stream</span></span>
+            </div>
+            <div class="hidden md:flex items-center space-x-10 text-[10px] tracking-[0.4em] uppercase font-bold text-slate-400">
+                <a href="#stats" class="hover:text-cyan-400 transition">Metrics</a>
+                <a href="#tech" class="hover:text-cyan-400 transition">Tech Stack</a>
+                <a href="#faq" class="hover:text-cyan-400 transition">F.A.Q</a>
+                <button class="border border-cyan-400/50 px-4 py-1 text-cyan-400 hover:bg-cyan-400 hover:text-black transition">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-20">
+        <div class="absolute inset-0 bg-gradient-to-b from-cyan-500/5 via-transparent to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-4 text-center relative">
+            <h1 class="text-6xl md:text-[120px] font-bold leading-none tracking-tighter mb-8">
+                CONTROL THE <br>
+                <span class="glow-text italic">INFRASTRUCTURE</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-2xl max-w-3xl mx-auto mb-12 font-light tracking-wide leading-relaxed">
+                The world's first autonomous cloud protocol. Zero human intervention. Total digital sovereignty.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <button class="bg-cyan-400 text-black px-12 py-5 font-bold uppercase tracking-widest hover:scale-105 transition shadow-[0_0_30px_rgba(0,242,255,0.4)]">Initiate Sequence</button>
+                <button class="border border-white/20 px-12 py-5 font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">Whitepaper</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="py-20 border-y border-white/5 bg-slate-950/80">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div>
+                <div class="text-4xl font-bold text-cyan-400 mb-2">99.67%</div>
+                <div class="text-[10px] uppercase tracking-[0.3em] text-slate-500 font-bold">Uptime Protocol</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-purple-500 mb-2">12.4ms</div>
+                <div class="text-[10px] uppercase tracking-[0.3em] text-slate-500 font-bold">Global Latency</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-pink-500 mb-2">1.2Pb/s</div>
+                <div class="text-[10px] uppercase tracking-[0.3em] text-slate-500 font-bold">Data Throughput</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-blue-500 mb-2">256-Bit</div>
+                <div class="text-[10px] uppercase tracking-[0.3em] text-slate-500 font-bold">Quantum Encryption</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech" class="py-32">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="text-4xl md:text-6xl font-bold mb-8 uppercase italic tracking-tighter leading-none">High-Frequency <span class="text-cyan-400">Processing</span></h2>
+                <p class="text-slate-400 text-lg mb-10 leading-relaxed font-light">NexusStream operates on a non-linear data structure, allowing for simultaneous task execution without the bottlenecks of traditional sequential processing.</p>
+                <div class="space-y-6">
+                    <div class="p-6 cyber-card border-l-2 border-cyan-400">
+                        <h4 class="text-cyan-400 font-bold uppercase text-xs mb-2 tracking-widest">Core Feature 01</h4>
+                        <p class="text-sm">Real-time state synchronization across all peripheral nodes.</p>
+                    </div>
+                    <div class="p-6 cyber-card border-l-2 border-purple-500">
+                        <h4 class="text-purple-500 font-bold uppercase text-xs mb-2 tracking-widest">Core Feature 02</h4>
+                        <p class="text-sm">Automated sharding for infinite database horizontal scaling.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <div class="w-80 h-80 border border-cyan-400/30 rounded-full flex items-center justify-center floating">
+                    <div class="w-64 h-64 border-2 border-cyan-400/10 rounded-full flex items-center justify-center">
+                        <i data-lucide="box" class="w-24 h-24 text-cyan-400 glow-text"></i>
+                    </div>
+                </div>
+                <div class="absolute top-0 left-1/2 w-4 h-4 bg-cyan-400 rounded-full animate-ping"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-slate-950/30">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="mb-20">
+                <h2 class="text-3xl font-bold uppercase tracking-[0.5em] text-center">System Modules</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-px bg-white/5 border border-white/5">
+                <div class="bg-slate-900 p-12 hover:bg-slate-800 transition group">
+                    <i data-lucide="fingerprint" class="w-10 h-10 text-cyan-400 mb-6 group-hover:scale-110 transition"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase italic">Identity 2.0</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Biometric-linked private keys that exist only in your physical proximity.</p>
+                </div>
+                <div class="bg-slate-900 p-12 hover:bg-slate-800 transition group">
+                    <i data-lucide="workflow" class="w-10 h-10 text-purple-400 mb-6 group-hover:scale-110 transition"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase italic">Neural Logic</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">AI that predicts your next workflow move based on 1,000+ data points.</p>
+                </div>
+                <div class="bg-slate-900 p-12 hover:bg-slate-800 transition group">
+                    <i data-lucide="zap" class="w-10 h-10 text-yellow-400 mb-6 group-hover:scale-110 transition"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase italic">Flash Sync</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Instant deployment to 500 edge locations in under 400 milliseconds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-32">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-16 text-center italic tracking-tighter">TECHNICAL <span class="text-cyan-400">FAQ</span></h2>
+            <div class="space-y-4">
+                <details class="group cyber-card p-6 cursor-pointer rounded-lg">
+                    <summary class="flex justify-between items-center font-bold uppercase text-sm tracking-widest list-none">
+                        How is the data distributed?
+                        <i data-lucide="plus" class="w-4 h-4 group-open:rotate-45 transition"></i>
+                    </summary>
+                    <p class="pt-4 text-slate-500 text-sm leading-relaxed font-light border-t border-white/5 mt-4">
+                        NexusStream utilizes a proprietary Mesh-Layer technology that fragments files across a decentralized cluster of nodes, ensuring that no single server holds a complete set of your encrypted data.
+                    </p>
+                </details>
+                <details class="group cyber-card p-6 cursor-pointer rounded-lg">
+                    <summary class="flex justify-between items-center font-bold uppercase text-sm tracking-widest list-none">
+                        Is it quantum resistant?
+                        <i data-lucide="plus" class="w-4 h-4 group-open:rotate-45 transition"></i>
+                    </summary>
+                    <p class="pt-4 text-slate-500 text-sm leading-relaxed font-light border-t border-white/5 mt-4">
+                        Our protocol employs Lattice-based cryptography, which is currently theorized to be resistant to quantum computing decryption attempts.
+                    </p>
+                </details>
+                <details class="group cyber-card p-6 cursor-pointer rounded-lg">
+                    <summary class="flex justify-between items-center font-bold uppercase text-sm tracking-widest list-none">
+                        What is the node uptime?
+                        <i data-lucide="plus" class="w-4 h-4 group-open:rotate-45 transition"></i>
+                    </summary>
+                    <p class="pt-4 text-slate-500 text-sm leading-relaxed font-light border-t border-white/5 mt-4">
+                        Due to the self-healing nature of the network, if one node fails, the traffic is instantly rerouted to the nearest healthy node without session loss.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-40 relative">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <div class="p-[1px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent mb-12"></div>
+            <h2 class="text-5xl font-bold mb-8 uppercase tracking-widest">Bridge to the <span class="text-cyan-400">Void</span></h2>
+            <p class="text-slate-400 mb-12 max-w-xl mx-auto uppercase text-xs tracking-[0.5em]">Establishing Connection... 94%</p>
+            <button class="bg-white text-black font-bold px-16 py-6 rounded-none hover:bg-cyan-400 transition tracking-[0.5em] uppercase text-sm">Join the Network</button>
+        </div>
+    </section>
+
+    <footer class="py-20 border-t border-white/5 bg-black">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 text-slate-500 text-[10px] tracking-[0.4em] uppercase font-bold">
+            <div class="flex items-center gap-6">
+                <span>&copy; 2026 NEXUS_STRM</span>
+                <span class="text-cyan-400">Status: Terminal_Live</span>
+            </div>
+            <div class="flex md:justify-end gap-12">
+                <a href="#" class="hover:text-white transition">Network Ledger</a>
+                <a href="#" class="hover:text-white transition">API Documentation</a>
+                <a href="#" class="hover:text-white transition">Privacy Protocol</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Theme Toggle Functionality
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const themeLabel = document.getElementById('themeLabel');
+        const htmlElement = document.documentElement;
+
+        // Check for saved theme preference or default to dark mode
+        const currentTheme = localStorage.getItem('theme') || 'dark';
+        htmlElement.setAttribute('data-theme', currentTheme);
+        updateThemeUI(currentTheme);
+
+        // Theme toggle click handler
+        themeToggle.addEventListener('click', () => {
+            const theme = htmlElement.getAttribute('data-theme');
+            const newTheme = theme === 'dark' ? 'light' : 'dark';
+            
+            htmlElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeUI(newTheme);
+        });
+
+        // Update UI based on theme
+        function updateThemeUI(theme) {
+            const iconEl = themeIcon.querySelector('i');
+            if (theme === 'light') {
+                iconEl.setAttribute('data-lucide', 'moon');
+                themeLabel.textContent = 'Light';
+            } else {
+                iconEl.setAttribute('data-lucide', 'sun');
+                themeLabel.textContent = 'Dark';
+            }
+            lucide.createIcons();
+        }
+
+        // Listen for system theme changes
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+            if (!localStorage.getItem('theme')) {
+                const newTheme = e.matches ? 'light' : 'dark';
+                htmlElement.setAttribute('data-theme', newTheme);
+                updateThemeUI(newTheme);
+            }
+        });
+    </script>
+</body>
+</html>
